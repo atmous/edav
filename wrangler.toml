@@ -1,0 +1,13 @@
+name = "edav"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+# Pages deployment: bind D1 as DB in Pages project settings, output dir "public".
+# Worker deployment: fill database_id after `wrangler d1 create edav`.
+[[d1_databases]]
+binding = "DB"
+database_name = "edav"
+database_id = "<your-d1-database-id>"
+
+[[kv_namespaces]]
+binding = "BLOBS"
+id = "<your-kv-namespace-id>"
